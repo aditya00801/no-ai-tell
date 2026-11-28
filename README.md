@@ -7,7 +7,7 @@ A small collection of Claude skills for writing text and code that reads and wor
 | Skill | What it does |
 |---|---|
 | [`no-ai-tells`](skills/no-ai-tells/SKILL.md) | Removes common machine-writing marks from prose and code: stock phrases, filler, fake sources, chatbot residue, and uniform structure. |
-| [`writing-code`](skills/writing-code/SKILL.md) | Guides code writing toward correct, secure, project-matched code: verified dependencies, handled edge cases, no silent failures, and checks for common security issues. |
+| [`writing-code`](skills/writing-code/SKILL.md) | Guides code writing so it reads like a person wrote it: matches the project's style, fewer and better comments, no over-engineering, no blanket error handling, verified dependencies, and natural commit messages and READMEs. |
 
 Each skill has a `references/` folder with the research it is based on. Read it when you want to know where a rule comes from.
 
